@@ -2,7 +2,7 @@
 
 An analysis of 1,000 company sales transactions across 10 products, from January 2023 to December 2025. I cleaned the data, tested relationships in SPSS, built a Power BI dashboard and presented the findings in a 14-slide report.
 
-![Sales Performance Dashboard](images/sales-dashboard.jpg)
+![Sales Performance Dashboard](sales-dashboard.jpg)
 
 ## Question
 
@@ -39,6 +39,6 @@ The data file is not included in this repository. To rerun the analysis, put it 
 ## Files
 
 - `analysis.py`: reproduces the figures above
-- `images/sales-dashboard.jpg`: dashboard from the report
+- `sales-dashboard.jpg`: dashboard from the report
 
 **Author:** Nehemiah Olaiya · [LinkedIn](https://www.linkedin.com/in/olaiya-nehemiah-6a7bba3ba)
